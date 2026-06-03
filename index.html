@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Затмение | Серебряные украшения</title>
+    <!-- Шрифт Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+          rel="stylesheet">
+    <!-- Font Awesome 6 (символы) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=r__-7cKnOX-G33I1-l-1FylrTnfnJ4wN4ou7xCFLsy9UJnXxVaUE2zSGmiaSL7rcglrmX2KdSy9Llqv2skKo71Km2ikMh6ontSiCNpWLw_E7sUDSA1RR907T1ahcWX-bHyhxs4QK_ut2-rTYLkGwalGVB--o9pukKSVFXYEDet5hBmmgpOwQmnzPZGryowIc1MiBbJtGNutgbsMq46Dp_PnoowFj5I0HllJ7-I6KLB5BqrPhM14AqnE3VJ9vN5kPtJRospta55ZUgM1q9RnFPZNrwe2Y32uGUTLsCYspJdmVBUjh2BAxx1tStEZOS2Vot_EVYUPPtCR-UA-g-Qjoi28iYdhTj-yDh2MWLwL3S2t2hxVTU4767kEhajZ86ExgFK61BypsqMJX_f2VTdHgYfQH_eQxUcLiHz5G9wKq85cVQndz_-n0CR133uUbZ5Yt7zDfRLqFSaVGqtveOkkTJ-xCjgQMhl3LQ6PWnIIIrLETmF7_MKbcd8LKAc7cIgSo2k5UAparVdsq_8JH2JNQ2Uv0wYgLWNToZ7NWJyWMV3Lgy9sBzKVeF7o-QmZI4WaobNwzYqDK1tW5cVnPGHOLN0Dy9ZkhhB5mSyb0Xim76qwWNnEepAajAutEKUYVP8voqahS7U5HtNZQ4EQvCVR1dlbs6O7Y83NX0hyU4hOTq-BDaetzmKbW5FOMTbeJ6SIXkbkoR8TDngKRGJeiix1kEMhhAs046sbH3ivVL8q16woyhWIMEf4f_TrN3oYZt9RxScvyPS4ELZ3jCOvUoLCtCifmXg0VNO-OApVBvzE6GsbY5MZnOMoDdMTHJzFiWBDYyXJSTwOJJBSXJJmqXnNbgt6hpwM5XCaizvIJ5XSW_6I" charset="UTF-8"></script><style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff; /* белый основной */
+            color: #e0c3a5; /* почти черный */
+            scroll-behavior: smooth;
+            scroll-snap-type: y mandatory;
+            overflow-y: scroll;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        /* контейнер */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        main > .container {
+            padding-top: 40px;
+        }
+
+        /* ========= ШАПКА ========= */
+        .header {
+            background: #ffffff;
+            border-radius: 0;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
+            padding: 16px 24px;
+            margin: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(2px);
+            background-color: rgba(255, 255, 255, 0.95);
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .logo-area:hover {
+            opacity: 0.8;
+        }
+
+        .logo-img {
+            width: 154px;
+            height: 35px;
+            background: #ffffff; /* бежевый фон-заглушка */
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 600;
+            color: #3e2c1f;
+        }
+
+        /* пометка "заменить своим файлом" для логотипа */
+        .logo-img img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        /* прозрачные кнопки */
+        .nav-btn, .btn-transparent {
+            background: #f5efe7;
+            border: none;
+            border-radius: 5px;
+            padding: 8px 16px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: 0.2s;
+            color: #2c2c2c;
+        }
+
+        .nav-btn:hover, .btn-transparent:hover {
+            background-color: #f1efec; /* светло-серый/бежевый */
+        }
+
+        .icon-badge {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .badge-count {
+            background-color: #a37c55;
+            color: white;
+            font-size: 0.7rem;
+            border-radius: 30px;
+            padding: 2px 6px;
+            margin-left: 4px;
+        }
+
+        /* основной контент */
+        .page {
+            display: none;
+            animation: fade 0.3s ease;
+        }
+
+        .active-page {
+            display: block;
+        }
+
+        .page .container {
+            padding-top: 40px;
+        }
+
+        #homePage.active-page {
+            scroll-snap-type: y mandatory;
+            overflow-y: scroll;
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* секции главной (fullscreen) */
+        .fullscreen-hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin: 0;
+            border-radius: 24px;
+            position: relative;
+            background-color: #f8f6f2;
+            height: 100vh;
+            scroll-snap-align: start;
+        }
+
+        .hero-content {
+            background: transparent;
+            backdrop-filter: blur(4px);
+            padding: 32px 48px;
+            border-radius: 20px;
+        }
+
+        .history-section {
+            height: 100vh;
+            scroll-snap-align: start;
+            display: flex;
+            align-items: center;
+        }
+
+        /* каталог сетка */
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 32px;
+            margin: 40px 0;
+        }
+
+        .product-card {
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: 0.2s;
+            cursor: pointer;
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.03);
+            border: 1px solid #f0eae2;
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.05);
+        }
+
+       /* карточки товаров */
+.product-img {
+    width: 100%;
+    height: 320px; /* одинаковая высота */
+    object-fit: cover; /* обрезает лишнее */
+    object-position: center;
+    background: #f3efe8;
+}
+
+/* главное фото товара */
+.main-img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 24px;
+    background: #f0e9e2;
+}
+
+/* миниатюры */
+.thumb {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #ece4db;
+}
+
+        .product-info {
+            padding: 16px;
+        }
+
+        .price {
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin: 8px 0;
+            color: #2c2c2c;
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        /* фильтр категорий */
+        .categories-bar {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin: 30px 0 20px;
+        }
+
+        .cat-btn {
+            background: transparent;
+            border-radius: 40px;
+            padding: 8px 20px;
+            font-family: 'Inter';
+            border: 1px solid #ddd8d0;
+            transition: 0.2s;
+            cursor: pointer;
+        }
+
+        .cat-btn.active {
+            background: #e4dbcf;
+            border-color: #b7a48e;
+        }
+
+        /* страница товара */
+        .product-detail {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin: 40px 0;
+        }
+
+        .detail-gallery {
+            flex: 1.2;
+        }
+
+        .detail-info {
+            flex: 1;
+        }
+
+        .main-img {
+            width: 100%;
+            border-radius: 24px;
+            background: #f0e9e2;
+        }
+
+        .thumbnails {
+            display: flex;
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .thumb {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 12px;
+            cursor: pointer;
+            background: #ece4db;
+        }
+
+        /* корзина / избранное */
+        .cart-item, .fav-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ece2d8;
+            padding: 16px 0;
+        }
+
+        .order-form {
+            background: #fefaf5;
+            padding: 24px;
+            border-radius: 24px;
+            margin-top: 24px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ddd2c4;
+            border-radius: 12px;
+            font-family: 'Inter';
+        }
+
+        button {
+            font-family: 'Inter';
+        }
+
+        /* подвал */
+        .footer {
+            background: #f5f0ea;
+            margin-top: auto;
+            padding: 24px 24px 550px;
+            border-radius: 20px 20px 0 0;
+            text-align: center;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 28px;
+            margin: 20px 0;
+            font-size: 1.8rem;
+        }
+
+        .social-icons a {
+            color: #3e3a35;
+            transition: 0.2s;
+        }
+
+        .footer a {
+            text-decoration: none;
+        }
+
+        @media (max-width: 700px) {
+@media (max-width: 700px) {
+    /* Стили для избранного и корзины - вертикальное расположение */
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 12px;
+        padding: 16px;
+        background: #fff;
+        border-radius: 16px;
+        margin-bottom: 12px;
+        border: 1px solid #f0eae2;
+    }
+    
+    .cart-item > div:first-child {
+        width: 100%;
+        margin-bottom: 8px;
+        font-size: 15px;
+    }
+    
+    .cart-item > div:last-child {
+        display: flex;
+        gap: 10px;
+        width: 100%;
+        justify-content: flex-start;
+    }
+    
+    /* Кнопки в избранном и корзине */
+    .cart-item .btn-transparent,
+    .cart-item button {
+        padding: 8px 16px;
+        font-size: 14px;
+        flex: 1;
+        min-width: 0;
+        white-space: nowrap;
+    }
+    
+    /* Кнопка "Удалить" */
+    .cart-item .remove-fav,
+    .cart-item .remove-item {
+        background: #fff0ed;
+        border-color: #c0aa8a !important;
+    }
+    
+    /* Кнопка "В корзину" / переместить */
+    .cart-item .move-cart,
+    .cart-item .add-to-cart {
+        background: #f5efe7;
+        border-color: #c0aa8a !important;
+    }
+}
+      
+
+    .header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 16px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    /* скрываем текст в кнопках */
+    .nav-btn {
+        font-size: 0;
+        padding: 10px 12px;
+        min-width: auto;
+    }
+
+    /* показываем только иконки */
+    .nav-btn i {
+        font-size: 20px;
+    }
+
+    /* счетчик корзины оставляем видимым */
+    .badge-count {
+        font-size: 0.7rem;
+        margin-left: 2px;
+    }
+
+    .hero-content {
+        padding: 20px;
+    }
+
+    /* уменьшаем логотип */
+    .logo-img {
+        width: 56px;
+        height: 56px;
+    }
+}
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="logo-area">
+        <!-- Логотип: пометка "заменить своим файлом" -->
+        <div class="logo-img">
+            <!-- ★ заменить своим файлом (логотип) ★ -->
+            <img src="fotochi/logo.jpg" alt="логотип затмение">
+            <!-- / заменить своим файлом -->
+        </div>
+    </div>
+    <div class="nav-links">
+        <button class="nav-btn" data-nav="home"><i class="fas fa-home"></i> <!-- символ --> Главная</button>
+        <button class="nav-btn" data-nav="catalog"><i class="fas fa-store"></i> <!-- символ --> Каталог</button>
+        <button class="nav-btn" data-nav="favorites"><i class="fas fa-heart"></i> <!-- символ --> Избранное</button>
+        <button class="nav-btn" data-nav="cart"><i class="fas fa-shopping-bag"></i> <!-- символ --> Корзина <span
+                id="cartCounter" class="badge-count">0</span></button>
+    </div>
+</div>
+
+<main>
+    <!-- ГЛАВНАЯ СТРАНИЦА -->
+    <div id="homePage" class="page active-page">
+        <!-- fullscreen 1 -->
+        <div class="fullscreen-hero"
+             style="background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.2)), url('fotochi/fototai.jpg'); background-size:cover;">
+            <!-- ★ заменить своим файлом (фото 1 на весь экран) ★ -->
+            <div class="hero-content">
+                <h2>Серебряные украшения «Затмение»</h2>
+                <button class="btn-transparent" data-nav="catalog" style="border:1px solid #b7a07e; margin-top:20px;">
+                    Перейти к каталогу →
+                </button>
+            </div>
+        </div>
+        <!-- fullscreen 2 серьги -->
+        <div class="fullscreen-hero"
+             style="background-image: linear-gradient(rgba(0,0,0,0.05), rgba(0,0,0,0.15)), url('fotochi/fotoiri2.jpg');">
+            <!-- ★ заменить своим файлом (фото серьги) ★ -->
+            <div class="hero-content">
+                <h3>Серьги из серебра</h3>
+                <button class="btn-transparent" data-category="ser" style="border:1px solid #b7a07e;">Перейти к
+                    ассортименту серьги →
+                </button>
+            </div>
+        </div>
+        <!-- fullscreen 3 кольцо -->
+        <div class="fullscreen-hero"
+             style="background-image: linear-gradient(rgba(0,0,0,0.05), rgba(0,0,0,0.15)), url('fotochi/fotoryk2.JPG');">
+            <!-- ★ заменить своим файлом (фото кольцо) ★ -->
+            <div class="hero-content">
+                <h3>Кольца ручной работы</h3>
+                <button class="btn-transparent" data-category="kol" style="border:1px solid #b7a07e;">Перейти к
+                    ассортименту кольца →
+                </button>
+            </div>
+        </div>
+        <!-- fullscreen 4 цепь/шея -->
+        <div class="fullscreen-hero"
+             style="background-image: linear-gradient(rgba(0,0,0,0.05), rgba(0,0,0,0.15)), url('fotochi/fotomodel3.jpg');">
+            <!-- ★ заменить своим файлом (фото цепь/шея) ★ -->
+            <div class="hero-content">
+                <h3>Украшения на шею</h3>
+                <button class="btn-transparent" data-category="neck" style="border:1px solid #b7a07e;">Перейти к
+                    ассортименту украшения на шею →
+                </button>
+            </div>
+        </div>
+        <!-- История компании -->
+        <div class="fullscreen-hero"
+                 style="background-image: linear-gradient(rgba(0,0,0,0.05), rgba(0,0,0,0.15)), url(fotochi/fotobandana.jpg); background-size: cover;"> 
+                <div class="hero-content">
+                    <h2>О компании «Затмение»</h2>
+                    <p style="max-width:600px; margin:10px auto; line-height:1">
+Украшения которые затмят всех! 
+С 2020 года наша команда радует покупателей серебряными украшениями с уникальным дизайном. 
+Мы Питерский бренд, который верит, что украшения хранят энергию момента, поэтому будем рады принять индивидуальные заказы. Оффлайн магазин-маркеты, расписание которых можно узнать в соцсетях.
+Подписывайтесь, радуйте себя, вас ждет много нового и интересного! 
+Ваша команда «Затмение»</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- КАТАЛОГ (21 товар) -->
+    <div id="catalogPage" class="page">
+        <div class="container">
+            <h2>Каталог украшений</h2>
+            <div class="categories-bar" id="categoryFilter">
+                <button class="cat-btn active" data-filter="all">Все украшения</button>
+                <button class="cat-btn" data-filter="кольца">Кольца</button>
+                <button class="cat-btn" data-filter="серьги">Серьги</button>
+                <button class="cat-btn" data-filter="украшения на шею">Украшения на шею</button>
+            </div>
+            <div id="catalogGrid" class="catalog-grid"></div>
+        </div>
+    </div>
+
+    <!-- СТРАНИЦА ТОВАРА (детали) -->
+    <div id="productPage" class="page">
+        <div class="container" id="productDetailContainer"></div>
+    </div>
+
+    <!-- ИЗБРАННОЕ -->
+    <div id="favoritesPage" class="page">
+        <div class="container">
+            <h2>Избранное ❤️</h2>
+            <div id="favoritesList"></div>
+        </div>
+    </div>
+
+    <!-- КОРЗИНА + ОФОРМЛЕНИЕ -->
+    <div id="cartPage" class="page">
+        <div class="container">
+            <h2>Корзина</h2>
+            <div id="cartItemsList"></div>
+            <div id="orderSection" class="order-form">
+                <h3>Оформление заказа</h3>
+                <input type="text" id="userName" placeholder="Ваше имя" required>
+                <input type="tel" id="userPhone" placeholder="Телефон">
+                <textarea id="userAddress" rows="2" placeholder="Адрес доставки"></textarea>
+                <button id="submitOrderBtn" class="btn-transparent" style="border:1px solid #c0aa8a;">Оформить заказ
+                </button>
+                <p id="orderStatus" style="margin-top:12px;"></p>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="social-icons">
+            <!-- символы соцсетей -->
+            <a href="https://vk.ru/eclipsesjewelry" target="_blank" rel="noopener noreferrer"><i class="fab fa-vk"></i> <!-- символ VK --></a>
+            <a href="https://t.me/eeclipsssse" target="_blank" rel="noopener noreferrer"><i class="fab fa-telegram"></i> <!-- символ Telegram --></a>
+            <a href="https://pin.it/1wVBMihZd" target="_blank" rel="noopener noreferrer"><i class="fab fa-pinterest"></i> <!-- символ Pinterest --></a>
+        </div>
+        <p><i class="fas fa-phone-alt"></i> <!-- символ --> +7 (950) 031-44-77</p>
+        <p><i class="fas fa-envelope"></i> <!-- символ --> eclipse@yandex.ru</p>
+        <small>Серебряные украшения «Затмение»</small>
+    </div>
+</main>
+
+<script>
+// ------------------- ТОВАРЫ (каждый отдельно) -------------------
+const products = [
+  // ========== КОЛЬЦА ==========
+  {
+    id: 1,
+    name: "Кольцо «Лунный свет»",
+    category: "кольца",
+    price: 3500,
+    description: "Элегантное кольцо из серебра 925 пробы с матовым покрытием. Размер регулируется благодаря рисунку, поэтому подойдет на любой размер и при этом каждому будет комфортно.",
+    mainImage: "fotochi/кольца/kolzo.jpg",
+    images: ["fotochi/кольца/kolzo2.jpg", "fotochi/кольца/kolzo3.jpg"]
+  },
+  {
+    id: 2,
+    name: "Кольцо «Полночь»",
+    category: "кольца",
+    price: 3200,
+    description: "Двойное кольцо из серебра 925 пробы. Подвижная часть кольца делает дизайн необычным, а возможность регулировки делает кольцо универсальным для всех.",
+    mainImage: "fotochi/кольца/kolzo8.jpg",
+    images: ["fotochi/кольца/kolzo10.jpg", "fotochi/кольца/kolzo13.jpg"]
+  },
+  {
+    id: 3,
+    name: "Кольцо «Васильки»",
+    category: "кольца",
+    price: 4000,
+    description: "Лёгкое и изящное кольцо в виде васильков из серебра 925 пробы с полуматовым покрытием, имеет регулировку размера.",
+    mainImage: "fotochi/кольца/kolzo9.jpg",
+    images: ["fotochi/кольца/kolzo15.jpg", "fotochi/кольца/kolzo16.jpg"]
+  },
+  {
+    id: 4,
+    name: "Кольцо «Затмение»",
+    category: "кольца",
+    price: 3000,
+    description: "Нежное кольцо из серебра 925 пробы с эффектом сатинирования. Можно носить в двух вариантах: затмением, а также волной.",
+    mainImage: "fotochi/кольца/kolzo5.jpg",
+    images: ["fotochi/кольца/kolzo6.jpg", "fotochi/кольца/kolzo4.jpg"]
+  },
+  {
+    id: 5,
+    name: "Кольцо «Устрица»",
+    category: "кольца",
+    price: 4750,
+    description: "Массивное кольцо из серебра 925 пробы с перламутром, кольцо регулируемое. В комплекте есть серьги.",
+    mainImage: "fotochi/кольца/kolzo11.jpg",
+    images: ["fotochi/кольца/kolzo17.jpg", "fotochi/кольца/kolzo14.jpg"]
+  },
+  {
+    id: 6,
+    name: "Кольцо «Поле»",
+    category: "кольца",
+    price: 5600,
+    description: "Нежное кольцо из серебра 925 пробы с фианитами выглядит, как летнее поле усыпанное цветами. Кольцо регулируется.",
+    mainImage: "fotochi/кольца/kolzo12.jpg",
+    images: ["fotochi/кольца/kolzo21.jpg", "fotochi/кольца/kolzo20.jpg"]
+  },
+  {
+    id: 7,
+    name: "Кольцо «Зеленый халцедон»",
+    category: "кольца",
+    price: 4100,
+    description: "Наполовину мягкое кольцо из серебра 925 пробы с зеленым халцедоном.",
+    mainImage: "fotochi/кольца/kolzo18.jpg",
+    images: ["fotochi/кольца/kolzo7.jpg", "fotochi/кольца/kolzo19.jpg"]
+  },
+
+  // ========== СЕРЬГИ ==========
+  {
+    id: 8,
+    name: "Серьги «Звездопад»",
+    category: "серьги",
+    price: 6000,
+    description: "Длинные и элегантные серьги-гвоздики из серебра 925 пробы, которые затмят всех на важном вечере, а вашу красоту только подчеркнут.",
+    mainImage: "fotochi/fototai2.jpg",
+    images: ["fotochi/серьги/sergi3.jpg", "fotochi/серьги/fototai3.jpg"]
+  },
+  {
+    id: 9,
+    name: "Серьги «Спираль»",
+    category: "серьги",
+    price: 5000,
+    description: "Серьги-спирали из серебра 925 пробы с полуматовым покрытием. Серьги-гвоздики имееют в пару кольцо.",
+    mainImage: "fotochi/серьги/sergi.jpg",
+    images: ["fotochi/серьги/sergi2.jpg", "fotochi/fotoiri.jpg"]
+  },
+  {
+    id: 10,
+    name: "Серьги «Кудри»",
+    category: "серьги",
+    price: 4000,
+    description: "Серьги из серебра 925 пробы на гвоздике.",
+    mainImage: "fotochi/серьги/sergi4.jpg",
+    images: ["fotochi/fotoiri2.jpg", "fotochi/серьги/sergi5.jpg"]
+  },
+  {
+    id: 11,
+    name: "Серьги «Устрицы»",
+    category: "серьги",
+    price: 5200,
+    description: "Серьги-гвоздики из серебра 925 пробы с перламутром. В пару к ним можжно приобрести кольцо.",
+    mainImage: "fotochi/серьги/sergi6.jpg",
+    images: ["fotochi/кольца/kolzo11.jpg", "fotochi/кольца/kolzo17.jpg"]
+  },
+  {
+    id: 12,
+    name: "Серьги «Ракушка»",
+    category: "серьги",
+    price: 5000,
+    description: "Нежные серьги на лето из серебра 925 пробы с жемчугом.",
+    mainImage: "fotochi/серьги/fotomodel5.jpg",
+    images: ["fotochi/серьги/sergi9.jpg", "fotochi/серьги/sergi7.jpg"]
+  },
+  {
+    id: 13,
+    name: "Серьги «Овальные кольца»",
+    category: "серьги",
+    price: 9000,
+    description: "Строгие линии и серебро 925 пробы, английская застежка.",
+    mainImage: "fotochi/серьги/sergi8.jpg",
+    images: ["fotochi/серьги/sergi10.jpg", "fotochi/серьги/sergi11.jpg"]
+  },
+  {
+    id: 14,
+    name: "Серьги «Кафф с жемчугом»",
+    category: "серьги",
+    price: 2000,
+    description: "Приятное дополнение к каждому образу, кафф сделан из серебра 925 пробы и служит украшением для хрящика уха, для него не нужны проколы.",
+    mainImage: "fotochi/серьги/kaff.jpg",
+    images: ["fotochi/серьги/kaff.jpg", "fotochi/серьги/kaff.jpg"]
+  },
+
+  // ========== УКРАШЕНИЯ НА ШЕЮ ==========
+  {
+    id: 15,
+    name: "Подвеска «Любовь»",
+    category: "украшения на шею",
+    price: 5800,
+    description: "Подвеска с россыпью звёзд.",
+    mainImage: "fotochi/укр на шею/kylon2.jpg",
+    images: ["fotochi/укр на шею/kylon2.jpg", "fotochi/укр на шею/kylon3.jpg"]
+  },
+  {
+    id: 16,
+    name: "Колье «Капля ночи»",
+    category: "украшения на шею",
+    price: 4800,
+    description: "Длинное колье с цепочкой и подвеской.",
+    mainImage: "fotochi/укр на шею/kylon3.jpg",
+    images: ["fotochi/укр на шею/kylon.jpg", "fotochi/укр на шею/kylon4.jpg"]
+  },
+  {
+    id: 17,
+    name: "Цепочка «Гранат»",
+    category: "украшения на шею",
+    price: 6400,
+    description: "Чистое серебро, панцирное плетение.",
+    mainImage: "fotochi/укр на шею/kylon6.jpg",
+    images: ["fotochi/укр на шею/kylon.jpg", "fotochi/укр на шею/kylon5.jpg"]
+  },
+  {
+    id: 18,
+    name: "Колье «Россыпь жемчуга»",
+    category: "украшения на шею",
+    price: 9600,
+    description: "Мистический кулон с лунным камнем.",
+    mainImage: "fotochi/укр на шею/kylon7.jpg",
+    images: ["fotochi/укр на шею/kylon2.jpg", "fotochi/укр на шею/kylon6.jpg"]
+  },
+  {
+    id: 19,
+    name: "Подвеска «Цветная радость»",
+    category: "украшения на шею",
+    price: 3500,
+    description: "Романтичная подвеска в форме сердца.",
+    mainImage: "fotochi/укр на шею/kylon8.jpg",
+    images: ["fotochi/укр на шею/kylon.jpg", "fotochi/укр на шею/kylon7.jpg"]
+  },
+  {
+    id: 20,
+    name: "Колье «Геометрия с жемчугом»",
+    category: "украшения на шею",
+    price: 8500,
+    description: "Женственное колье с жемчугом.",
+    mainImage: "fotochi/укр на шею/fotomodel.jpg",
+    images: ["fotochi/укр на шею/kylon3.jpg", "fotochi/укр на шею/kylon8.jpg"]
+  },
+  {
+    id: 21,
+    name: "Цепь «Лепестки»",
+    category: "украшения на шею",
+    price: 8100,
+    description: "Бусы из натурального лунного камня.",
+    mainImage: "fotochi/укр на шею/kylon10.jpg",
+    images: ["fotochi/укр на шею/kylon.jpg", "fotochi/укр на шею/kylon9.jpg"]
+  }
+];
+
+// localStorage: корзина, избранное
+let cart = JSON.parse(localStorage.getItem('eclipse_cart')) || [];
+let favorites = JSON.parse(localStorage.getItem('eclipse_favorites')) || [];
+
+function saveCart() {
+  localStorage.setItem('eclipse_cart', JSON.stringify(cart));
+  updateCartCounter();
+}
+
+function saveFav() {
+  localStorage.setItem('eclipse_favorites', JSON.stringify(favorites));
+}
+
+function updateCartCounter() {
+  let total = cart.reduce((sum, item) => sum + item.quantity, 0);
+  document.getElementById('cartCounter').innerText = total;
+}
+
+// Рендер каталога
+function renderCatalog(filterCat = 'all') {
+  let filtered = filterCat === 'all' ? products : products.filter(p => p.category === filterCat);
+  const grid = document.getElementById('catalogGrid');
+  if (!grid) return;
+  grid.innerHTML = filtered.map(p => `
+    <div class="product-card" data-id="${p.id}">
+      <img class="product-img" src="${p.mainImage}" alt="${p.name}">
+      <div class="product-info">
+        <h4>${p.name}</h4>
+        <div class="price">${p.price} ₽</div>
+        <div class="card-actions">
+          <button class="btn-transparent fav-toggle" data-id="${p.id}" style="border:1px solid #ddd;"><i class="fa-${favorites.some(f => f.id === p.id) ? 'solid' : 'regular'} fa-heart"></i></button>
+          <button class="btn-transparent add-to-cart" data-id="${p.id}" style="border:1px solid #ddd;">В корзину</button>
+        </div>
+      </div>
+    </div>
+  `).join('');
+  
+  document.querySelectorAll('.product-card').forEach(card => {
+    card.addEventListener('click', (e) => {
+      let target = e.target;
+      let isButton = target.classList.contains('fav-toggle') || target.classList.contains('add-to-cart') ||
+        target.closest('.fav-toggle') || target.closest('.add-to-cart');
+      if (isButton) return;
+      const id = parseInt(card.dataset.id);
+      showProductDetail(id);
+    });
+  });
+  attachProductButtons();
+}
+
+function attachProductButtons() {
+  document.querySelectorAll('.fav-toggle').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      let id = parseInt(btn.dataset.id);
+      let product = products.find(p => p.id === id);
+      if (favorites.some(f => f.id === id)) {
+        favorites = favorites.filter(f => f.id !== id);
+      } else {
+        favorites.push(product);
+      }
+      saveFav();
+      renderCatalog(document.querySelector('.cat-btn.active')?.dataset.filter || 'all');
+      if (document.getElementById('favoritesPage').classList.contains('active-page')) renderFavorites();
+    });
+  });
+  document.querySelectorAll('.add-to-cart').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      let id = parseInt(btn.dataset.id);
+      let existing = cart.find(i => i.id === id);
+      if (existing) existing.quantity += 1;
+      else cart.push({...products.find(p => p.id === id), quantity: 1});
+      saveCart();
+      alert('Товар добавлен в корзину');
+    });
+  });
+}
+
+function showProductDetail(id) {
+  const product = products.find(p => p.id === id);
+  if (!product) return;
+  const container = document.getElementById('productDetailContainer');
+  container.innerHTML = `
+    <div class="product-detail">
+      <div class="detail-gallery">
+        <img class="main-img" id="detailMainImg" src="${product.mainImage}" alt="${product.name}">
+        <div class="thumbnails">
+          ${product.images.map((img, i) => `<img class="thumb" src="${img}" data-img="${img}" alt="фото ${i + 1}">`).join('')}
+          <img class="thumb" src="${product.mainImage}" data-img="${product.mainImage}" alt="основное">
+        </div>
+      </div>
+      <div class="detail-info">
+        <h2>${product.name}</h2>
+        <p>${product.description}</p>
+        <div class="price" style="font-size:2rem;">${product.price} ₽</div>
+        <div style="display:flex; gap:16px; margin:20px 0;">
+          <button class="btn-transparent" id="detailAddFav" style="border:1px solid #b7a07e;"><i class="fa-${favorites.some(f => f.id === product.id) ? 'solid' : 'regular'} fa-heart"></i> Избранное</button>
+          <button class="btn-transparent" id="detailAddCart" style="border:1px solid #b7a07e;">В корзину</button>
+        </div>
+      </div>
+    </div>
+  `;
+  document.querySelectorAll('.thumb').forEach(thumb => {
+    thumb.addEventListener('click', () => {
+      document.getElementById('detailMainImg').src = thumb.dataset.img;
+    });
+  });
+  document.getElementById('detailAddFav').onclick = () => {
+    if (favorites.some(f => f.id === product.id)) favorites = favorites.filter(f => f.id !== product.id);
+    else favorites.push(product);
+    saveFav();
+    showProductDetail(product.id);
+  };
+  document.getElementById('detailAddCart').onclick = () => {
+    let existing = cart.find(i => i.id === product.id);
+    if (existing) existing.quantity += 1;
+    else cart.push({...product, quantity: 1});
+    saveCart();
+    alert('Добавлено в корзину');
+  };
+  switchPage('product');
+}
+
+function renderFavorites() {
+  const container = document.getElementById('favoritesList');
+  if (favorites.length === 0) {
+    container.innerHTML = '<p>Нет избранных украшений. Добавьте понравившиеся!</p>';
+    return;
+  }
+  container.innerHTML = favorites.map(fav => `
+    <div class="cart-item">
+      <div><strong>${fav.name}</strong> — ${fav.price} ₽</div>
+      <div>
+        <button class="btn-transparent remove-fav" data-id="${fav.id}">Удалить</button>
+        <button class="btn-transparent move-cart" data-id="${fav.id}">В корзину</button>
+      </div>
+    </div>
+  `).join('');
+  document.querySelectorAll('.remove-fav').forEach(btn => {
+    btn.onclick = () => {
+      let id = parseInt(btn.dataset.id);
+      favorites = favorites.filter(f => f.id !== id);
+      saveFav();
+      renderFavorites();
+    };
+  });
+  document.querySelectorAll('.move-cart').forEach(btn => {
+    btn.onclick = () => {
+      let id = parseInt(btn.dataset.id);
+      let prod = favorites.find(f => f.id === id);
+      let existing = cart.find(i => i.id === id);
+      if (existing) existing.quantity += 1;
+      else cart.push({...prod, quantity: 1});
+      saveCart();
+      favorites = favorites.filter(f => f.id !== id);
+      saveFav();
+      renderFavorites();
+      alert('Перемещено в корзину');
+    };
+  });
+}
+
+function renderCart() {
+  const container = document.getElementById('cartItemsList');
+  if (cart.length === 0) {
+    container.innerHTML = '<p>Корзина пуста. Добавьте украшения.</p>';
+    return;
+  }
+  let total = 0;
+  container.innerHTML = cart.map(item => {
+    total += item.price * item.quantity;
+    return `<div class="cart-item">
+      <div><strong>${item.name}</strong> | ${item.price}₽ x ${item.quantity} = ${item.price * item.quantity}₽</div>
+      <div>
+        <button class="btn-transparent dec-qty" data-id="${item.id}">-</button>
+        <span>${item.quantity}</span>
+        <button class="btn-transparent inc-qty" data-id="${item.id}">+</button>
+        <button class="btn-transparent remove-item" data-id="${item.id}">Удалить</button>
+      </div>
+    </div>`;
+  }).join('');
+  container.insertAdjacentHTML('beforeend', `<div style="text-align:right; margin-top:16px;"><strong>Итого: ${total} ₽</strong></div>`);
+  
+  document.querySelectorAll('.dec-qty').forEach(btn => {
+    btn.onclick = () => {
+      let id = parseInt(btn.dataset.id);
+      let idx = cart.findIndex(i => i.id === id);
+      if (cart[idx].quantity > 1) cart[idx].quantity--;
+      else cart.splice(idx, 1);
+      saveCart();
+      renderCart();
+    };
+  });
+  document.querySelectorAll('.inc-qty').forEach(btn => {
+    btn.onclick = () => {
+      let id = parseInt(btn.dataset.id);
+      let idx = cart.findIndex(i => i.id === id);
+      cart[idx].quantity++;
+      saveCart();
+      renderCart();
+    };
+  });
+  document.querySelectorAll('.remove-item').forEach(btn => {
+    btn.onclick = () => {
+      let id = parseInt(btn.dataset.id);
+      cart = cart.filter(i => i.id !== id);
+      saveCart();
+      renderCart();
+    };
+  });
+}
+
+document.getElementById('submitOrderBtn')?.addEventListener('click', () => {
+  if (cart.length === 0) {
+    document.getElementById('orderStatus').innerText = 'Корзина пуста!';
+    return;
+  }
+  let name = document.getElementById('userName').value;
+  if (!name) {
+    document.getElementById('orderStatus').innerText = 'Укажите имя';
+    return;
+  }
+  alert(`Заказ оформлен, ${name}! Спасибо за покупку в "Затмение"`);
+  cart = [];
+  saveCart();
+  renderCart();
+  document.getElementById('orderStatus').innerText = 'Заказ успешно создан!';
+});
+
+function switchPage(pageId) {
+  window.scrollTo(0, 0);
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active-page'));
+  document.getElementById(pageId + 'Page').classList.add('active-page');
+  if (pageId === 'catalog') renderCatalog(document.querySelector('.cat-btn.active')?.dataset.filter || 'all');
+  if (pageId === 'favorites') renderFavorites();
+  if (pageId === 'cart') renderCart();
+}
+
+// навигация
+document.querySelectorAll('[data-nav]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    switchPage(btn.dataset.nav);
+  });
+});
+document.querySelectorAll('[data-category]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    let catMap = {'ser': 'серьги', 'kol': 'кольца', 'neck': 'украшения на шею'};
+    let filterVal = catMap[btn.dataset.category];
+    if (filterVal) {
+      switchPage('catalog');
+      document.querySelectorAll('.cat-btn').forEach(c => c.classList.remove('active'));
+      let targetBtn = Array.from(document.querySelectorAll('.cat-btn')).find(b => b.dataset.filter === filterVal);
+      if (targetBtn) targetBtn.classList.add('active');
+      renderCatalog(filterVal);
+    } else switchPage('catalog');
+  });
+});
+document.getElementById('categoryFilter')?.addEventListener('click', (e) => {
+  if (e.target.classList.contains('cat-btn')) {
+    document.querySelectorAll('.cat-btn').forEach(btn => btn.classList.remove('active'));
+    e.target.classList.add('active');
+    renderCatalog(e.target.dataset.filter);
+  }
+});
+updateCartCounter();
+renderCatalog('all');
+
+// клик на логотип - переход на главную
+document.querySelector('.logo-area')?.addEventListener('click', () => {
+  switchPage('home');
+});
+
+// скроллинг между секциями на главной
+let isScrolling = false;
+let currentSectionIndex = 0;
+const homePage = document.getElementById('homePage');
+
+function updateSectionIndex() {
+  if (!homePage.classList.contains('active-page')) return;
+  const sections = homePage.querySelectorAll('.fullscreen-hero, .history-section');
+  const scrollPos = window.scrollY;
+  const windowCenter = scrollPos + window.innerHeight / 2;
+  for (let i = 0; i < sections.length; i++) {
+    const section = sections[i];
+    const sectionTop = section.offsetTop;
+    const sectionBottom = sectionTop + section.offsetHeight;
+    if (windowCenter >= sectionTop && windowCenter < sectionBottom) {
+      currentSectionIndex = i;
+      break;
+    }
+  }
+}
+
+function scrollToNextSection(direction) {
+  if (!homePage.classList.contains('active-page')) return;
+  if (isScrolling) return;
+  const sections = homePage.querySelectorAll('.fullscreen-hero, .history-section');
+  if (sections.length === 0) return;
+  updateSectionIndex();
+  let nextIndex = currentSectionIndex + direction;
+  if (nextIndex < 0) nextIndex = 0;
+  if (nextIndex >= sections.length) nextIndex = sections.length - 1;
+  if (nextIndex === currentSectionIndex) return;
+  isScrolling = true;
+  const targetPosition = sections[nextIndex].offsetTop;
+  window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+  currentSectionIndex = nextIndex;
+  setTimeout(() => { isScrolling = false; }, 1000);
+}
+
+document.addEventListener('wheel', (e) => {
+  if (!homePage.classList.contains('active-page')) return;
+  const target = e.target;
+  const isInScrollable = target.closest('.categories-bar') ||
+    target.closest('.catalog-grid') ||
+    target.closest('.cart-item');
+  if (isInScrollable) return;
+  e.preventDefault();
+  const direction = e.deltaY > 0 ? 1 : -1;
+  scrollToNextSection(direction);
+}, { passive: false });
+
+document.addEventListener('keydown', (e) => {
+  if (!homePage.classList.contains('active-page')) return;
+  if (e.key === 'ArrowDown') {
+    e.preventDefault();
+    scrollToNextSection(1);
+  } else if (e.key === 'ArrowUp') {
+    e.preventDefault();
+    scrollToNextSection(-1);
+  }
+});
+</script>
+</body>
+</html>
